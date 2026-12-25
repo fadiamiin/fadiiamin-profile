@@ -67,6 +67,12 @@ h2{font-weight:750;font-size:clamp(42px,5.6vw,84px);line-height:1.02;letter-spac
 .card:hover p{color:#ccc}.dark .card:hover p{color:#444}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center}
 .ph{aspect-ratio:4/5;overflow:hidden}.ph figcaption,.cap{font-size:13px;font-style:italic;opacity:.65;padding-top:10px;line-height:1.6}
+.speakgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:2px;margin:34px 0 44px}
+.speakgrid a{position:relative;display:block;overflow:hidden;background:#000;aspect-ratio:3/2}
+.speakgrid a.tall{aspect-ratio:auto}
+.speakgrid img{transition:.5s}.speakgrid a:hover img{transform:scale(1.05);opacity:.85}
+.speakgrid figcaption{position:absolute;inset:auto 0 0;padding:26px 16px 12px;color:#fff;font-size:13.5px;font-weight:700;background:linear-gradient(transparent,rgba(0,0,0,.85))}
+@media(max-width:850px){.speakgrid{grid-template-columns:1fr 1fr}.speakgrid a:first-child{grid-column:1/-1}}
 .big{font-size:clamp(19px,1.9vw,26px);line-height:1.85}
 .timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#fff3;border:1px solid #fff3;margin-top:44px}
 .timeline div{background:#0b0b0b;padding:26px}.timeline b{font-family:"Playfair Display",Amiri,serif;font-size:21px;display:block;margin-bottom:8px}
@@ -91,7 +97,7 @@ h2{font-weight:750;font-size:clamp(42px,5.6vw,84px);line-height:1.02;letter-spac
 .panel{display:none;border:2px solid currentColor;border-top:0}
 .panel.on{display:grid;grid-template-columns:1.15fr .85fr;animation:fade .55s ease}
 @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1}}
-.panel .pimg{aspect-ratio:16/10;overflow:hidden;min-height:320px}
+.panel .pimg{aspect-ratio:16/10;overflow:hidden;min-height:320px;background:#0b0b0b}.panel .pimg img{object-position:center}
 .panel .pbody{padding:38px}
 .panel .stage{font-size:12px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;opacity:.6}
 .panel h3{font-size:clamp(30px,3vw,44px);line-height:1.15;margin:12px 0 16px}
@@ -258,19 +264,19 @@ h1{font-size:clamp(58px,16vw,82px)}
 <button data-g="ai" data-p="ai2" data-en="IoT · Sensors" data-ar="إنترنت الأشياء">IoT · Sensors</button>
 <button data-g="ai" data-p="ai3" data-en="Blockchain · Data" data-ar="البلوك تشين">Blockchain · Data</button>
 <button data-g="ai" data-p="ai4" data-en="Autonomy · BVLOS" data-ar="التشغيل الذاتي">Autonomy · BVLOS</button></div>
-<div class="panel on" id="ai1"><div class="pimg"><img src="assets/drive-ai.jpg" alt="AI vision drone operations"></div><div class="pbody">
+<div class="panel on" id="ai1"><div class="pimg"><img src="assets/panel-ai-vision.jpg" alt="AI vision drone operations"></div><div class="pbody">
 <div class="stage">AI · VISION</div><h3 data-en="Artificial intelligence" data-ar="الذكاء الاصطناعي">Artificial intelligence</h3>
 <p data-en="Computer vision to detect and classify targets, and multispectral analysis for precision agriculture." data-ar="رؤية حاسوبية لكشف الأهداف وتصنيفها، وتحليل الصور متعددة الأطياف في الزراعة الدقيقة.">Computer vision to detect and classify targets, and multispectral analysis for precision agriculture.</p>
 <div class="pipe"><span data-en="Sense" data-ar="رصد">Sense</span><i>→</i><span data-en="Detect" data-ar="كشف">Detect</span><i>→</i><span data-en="Classify" data-ar="تصنيف">Classify</span><i>→</i><span data-en="Decide" data-ar="قرار">Decide</span></div></div></div>
-<div class="panel" id="ai2"><div class="pimg"><img src="assets/drive-iot.jpg" alt="Connected drone and sensor network"></div><div class="pbody">
+<div class="panel" id="ai2"><div class="pimg"><img src="assets/panel-iot.jpg" alt="Connected drone and sensor network"></div><div class="pbody">
 <div class="stage">IOT · SENSORS</div><h3 data-en="Internet of things" data-ar="إنترنت الأشياء">Internet of things</h3>
 <p data-en="Drones, docks and ground sensors linked into one monitoring network for smart cities and sites." data-ar="ربط الدرون والمحطات والحساسات الأرضية في منظومة مراقبة واحدة للمدن الذكية والمنشآت.">Drones, docks and ground sensors linked into one monitoring network for smart cities and sites.</p>
 <div class="pipe"><span data-en="Connect" data-ar="ربط">Connect</span><i>→</i><span data-en="Monitor" data-ar="مراقبة">Monitor</span><i>→</i><span data-en="Alert" data-ar="تنبيه">Alert</span><i>→</i><span data-en="Respond" data-ar="استجابة">Respond</span></div></div></div>
-<div class="panel" id="ai3"><div class="pimg"><img src="assets/p14.jpg" alt="Trusted flight data records"></div><div class="pbody">
+<div class="panel" id="ai3"><div class="pimg"><img src="assets/panel-blockchain.jpg" alt="Trusted flight data records"></div><div class="pbody">
 <div class="stage">BLOCKCHAIN · DATA</div><h3 data-en="Blockchain" data-ar="البلوك تشين">Blockchain</h3>
 <p data-en="Trusted flight and data records that support compliance and remote ID." data-ar="سجلات رحلات وبيانات موثوقة تدعم الامتثال والتعريف عن بعد.">Trusted flight and data records that support compliance and remote ID.</p>
 <div class="pipe"><span data-en="Record" data-ar="تسجيل">Record</span><i>→</i><span data-en="Verify" data-ar="تحقق">Verify</span><i>→</i><span data-en="Comply" data-ar="امتثال">Comply</span></div></div></div>
-<div class="panel" id="ai4"><div class="pimg"><img src="assets/drive-autonomy.jpg" alt="Drone-in-a-box autonomous operations"></div><div class="pbody">
+<div class="panel" id="ai4"><div class="pimg"><img src="assets/panel-autonomy.jpg" alt="Drone-in-a-box autonomous operations"></div><div class="pbody">
 <div class="stage">AUTONOMY · BVLOS</div><h3 data-en="Autonomy" data-ar="التشغيل الذاتي">Autonomy</h3>
 <p data-en="Drone-in-a-box docks and BVLOS operations that launch, recover and recharge without an on-site pilot." data-ar="محطات Drone-in-a-Box وعمليات BVLOS تُطلق الدرون وتستعيده وتشحنه دون طيار في الموقع.">Drone-in-a-box docks and BVLOS operations that launch, recover and recharge without an on-site pilot.</p>
 <div class="pipe"><span data-en="Launch" data-ar="إطلاق">Launch</span><i>→</i><span data-en="Fly BVLOS" data-ar="طيران BVLOS">Fly BVLOS</span><i>→</i><span data-en="Recover" data-ar="استعادة">Recover</span><i>→</i><span data-en="Recharge" data-ar="شحن">Recharge</span></div></div></div>
@@ -287,22 +293,22 @@ h1{font-size:clamp(58px,16vw,82px)}
 <button data-g="mfg" data-p="m4" data-en="Integration" data-ar="التكامل">Integration</button>
 <button data-g="mfg" data-p="m5" data-en="Quality &amp; Testing" data-ar="الجودة والاختبار">Quality &amp; Testing</button>
 <button data-g="mfg" data-p="m6" data-en="Training &amp; Delivery" data-ar="التدريب والتسليم">Training &amp; Delivery</button></div>
-<div class="panel on" id="m1"><div class="pimg"><img src="assets/p11.jpg" alt="Platform design"></div><div class="pbody"><div class="stage"><span data-en="Stage" data-ar="المرحلة">Stage</span> 01 / 06</div>
+<div class="panel on" id="m1"><div class="pimg"><img src="assets/panel-design.jpg" alt="Platform design"></div><div class="pbody"><div class="stage"><span data-en="Stage" data-ar="المرحلة">Stage</span> 01 / 06</div>
 <h3 data-en="Design" data-ar="التصميم">Design</h3><p data-en="The mission defines the platform: airframe, payload, sensors and ground station designed as one system." data-ar="المهمة تحدد المنصة: الهيكل والحمولة والحساسات والمحطة الأرضية تُصمم كمنظومة واحدة.">The mission defines the platform: airframe, payload, sensors and ground station designed as one system.</p>
 <ul><li data-en="Mission and requirements definition" data-ar="تحديد المهمة والمتطلبات">Mission and requirements definition</li><li data-en="Platform and payload selection" data-ar="اختيار المنصة والحمولة">Platform and payload selection</li></ul></div></div>
-<div class="panel" id="m2"><div class="pimg"><img src="assets/p13.jpg" alt="Prototyping"></div><div class="pbody"><div class="stage"><span data-en="Stage" data-ar="المرحلة">Stage</span> 02 / 06</div>
+<div class="panel" id="m2"><div class="pimg"><img src="assets/panel-prototyping.jpg" alt="Prototyping"></div><div class="pbody"><div class="stage"><span data-en="Stage" data-ar="المرحلة">Stage</span> 02 / 06</div>
 <h3 data-en="Prototyping" data-ar="النماذج الأولية">Prototyping</h3><p data-en="Rapid prototypes prove the concept in the field before production is committed." data-ar="نماذج أولية سريعة تُثبت الفكرة في الميدان قبل اعتماد الإنتاج.">Rapid prototypes prove the concept in the field before production is committed.</p>
 <ul><li data-en="Proof-of-concept builds" data-ar="بناء نماذج إثبات الفكرة">Proof-of-concept builds</li><li data-en="Field feedback into design" data-ar="تغذية راجعة من الميدان إلى التصميم">Field feedback into design</li></ul></div></div>
-<div class="panel" id="m3"><div class="pimg"><img src="assets/p6.jpg" alt="Assembly"></div><div class="pbody"><div class="stage"><span data-en="Stage" data-ar="المرحلة">Stage</span> 03 / 06</div>
+<div class="panel" id="m3"><div class="pimg"><img src="assets/panel-assembly.jpg" alt="Assembly"></div><div class="pbody"><div class="stage"><span data-en="Stage" data-ar="المرحلة">Stage</span> 03 / 06</div>
 <h3 data-en="Assembly" data-ar="التجميع">Assembly</h3><p data-en="Structured assembly processes drawing on Factory 4.0 principles, from components to a complete aircraft." data-ar="عمليات تجميع منظمة بمبادئ Factory 4.0، من المكونات إلى طائرة كاملة.">Structured assembly processes drawing on Factory 4.0 principles, from components to a complete aircraft.</p>
 <ul><li data-en="Documented production processes" data-ar="عمليات إنتاج موثقة">Documented production processes</li><li data-en="Component traceability" data-ar="تتبع المكونات">Component traceability</li></ul></div></div>
-<div class="panel" id="m4"><div class="pimg"><img src="assets/drive-integration.jpg" alt="Systems integration"></div><div class="pbody"><div class="stage"><span data-en="Stage" data-ar="المرحلة">Stage</span> 04 / 06</div>
+<div class="panel" id="m4"><div class="pimg"><img src="assets/panel-integration.jpg" alt="Systems integration"></div><div class="pbody"><div class="stage"><span data-en="Stage" data-ar="المرحلة">Stage</span> 04 / 06</div>
 <h3 data-en="Integration" data-ar="التكامل">Integration</h3><p data-en="Payloads, sensors, communications and ground control integrated and calibrated as one operational system." data-ar="الحمولات والحساسات والاتصالات والتحكم الأرضي تُكامل وتُعاير كمنظومة تشغيلية واحدة.">Payloads, sensors, communications and ground control integrated and calibrated as one operational system.</p>
 <ul><li data-en="Sensor and payload integration" data-ar="تكامل الحساسات والحمولات">Sensor and payload integration</li><li data-en="Ground station and C2 setup" data-ar="إعداد المحطة الأرضية والقيادة والسيطرة">Ground station and C2 setup</li></ul></div></div>
-<div class="panel" id="m5"><div class="pimg"><img src="assets/p17.jpg" alt="Quality and flight testing"></div><div class="pbody"><div class="stage"><span data-en="Stage" data-ar="المرحلة">Stage</span> 05 / 06</div>
+<div class="panel" id="m5"><div class="pimg"><img src="assets/panel-quality.jpg" alt="Quality and flight testing"></div><div class="pbody"><div class="stage"><span data-en="Stage" data-ar="المرحلة">Stage</span> 05 / 06</div>
 <h3 data-en="Quality &amp; Testing" data-ar="الجودة والاختبار">Quality &amp; Testing</h3><p data-en="Quality management and flight testing before any platform is handed over — ISO 9001, 14001 and 45001." data-ar="إدارة الجودة واختبارات الطيران قبل تسليم أي منصة — ISO 9001 و14001 و45001.">Quality management and flight testing before any platform is handed over — ISO 9001, 14001 and 45001.</p>
 <ul><li data-en="Acceptance flight tests" data-ar="اختبارات طيران للقبول">Acceptance flight tests</li><li data-en="Safety and compliance checks" data-ar="فحوصات السلامة والامتثال">Safety and compliance checks</li></ul></div></div>
-<div class="panel" id="m6"><div class="pimg"><img src="assets/p19.jpg" alt="Training and delivery"></div><div class="pbody"><div class="stage"><span data-en="Stage" data-ar="المرحلة">Stage</span> 06 / 06</div>
+<div class="panel" id="m6"><div class="pimg"><img src="assets/panel-training.jpg" alt="Training and delivery"></div><div class="pbody"><div class="stage"><span data-en="Stage" data-ar="المرحلة">Stage</span> 06 / 06</div>
 <h3 data-en="Training &amp; Delivery" data-ar="التدريب والتسليم">Training &amp; Delivery</h3><p data-en="Delivery is complete only when the client's team is trained to fly, maintain and operate the system." data-ar="التسليم يكتمل فقط عندما يتدرب فريق العميل على الطيران والصيانة والتشغيل.">Delivery is complete only when the client's team is trained to fly, maintain and operate the system.</p>
 <ul><li data-en="Operator and maintenance training" data-ar="تدريب المشغلين والصيانة">Operator and maintenance training</li><li data-en="Operational handover and support" data-ar="التسليم التشغيلي والدعم">Operational handover and support</li></ul></div></div>
 <div class="stats" style="margin-top:44px;border:1px solid #fff5">
@@ -347,6 +353,9 @@ h1{font-size:clamp(58px,16vw,82px)}
 <button data-img="assets/f-summit.jpg" data-cap-en="At international summits." data-cap-ar="في القمم الدولية."><img src="assets/f-summit.jpg" alt=""></button>
 <button data-img="assets/ig-speaking.jpg" data-cap-en="Speaking — Bridging Gaps." data-cap-ar="متحدثاً — Bridging Gaps."><img src="assets/ig-speaking.jpg" alt=""></button>
 <button data-img="assets/ig-vertiexpo.jpg" data-cap-en="Conference speaker — VertiExpo Dubai." data-cap-ar="متحدث مؤتمر — VertiExpo دبي."><img src="assets/ig-vertiexpo.jpg" alt=""></button>
+<button data-img="assets/ig-airexpo-panel.jpg" data-cap-en="Speaker — Abu Dhabi Air Expo 2024 panel." data-cap-ar="متحدث — جلسة معرض أبوظبي للطيران 2024."><img src="assets/ig-airexpo-panel.jpg" alt=""></button>
+<button data-img="assets/ig-airexpo-award.jpg" data-cap-en="Recognition — Abu Dhabi Air Expo 2024." data-cap-ar="تكريم — معرض أبوظبي للطيران 2024."><img src="assets/ig-airexpo-award.jpg" alt=""></button>
+<button data-img="assets/ig-vertiexpo-podium.jpg" data-cap-en="Presenting — VertiExpo Dubai 2025." data-cap-ar="عرض تقديمي — VertiExpo دبي 2025."><img src="assets/ig-vertiexpo-podium.jpg" alt=""></button>
 <button data-img="assets/f-booth.jpg" data-cap-en="Exhibitions and demonstrations." data-cap-ar="المعارض والعروض."><img src="assets/f-booth.jpg" alt=""></button>
 <button data-img="assets/p7.jpg" data-cap-en="Counter-UAV equipment." data-cap-ar="معدات مكافحة الدرون."><img src="assets/p7.jpg" alt=""></button>
 </div></div></section>
@@ -381,7 +390,15 @@ h1{font-size:clamp(58px,16vw,82px)}
 </div></div></section>
 
 <section id="speaking"><div class="label" data-en="On stage" data-ar="على المنصة">On stage</div>
-<h2 data-en="Speaking at international events" data-ar="متحدث في المؤتمرات الدولية">Speaking at international events</h2><div class="rows">
+<h2 data-en="Speaking at international events" data-ar="متحدث في المؤتمرات الدولية">Speaking at international events</h2>
+<div class="speakgrid">
+<a href="https://www.instagram.com/p/DCorQzjoB-w/" target="_blank" rel="noopener"><img src="assets/ig-airexpo-panel.jpg" alt="Fadi Elamin speaking on the Sustainability as the Future of Air Mobility panel, Abu Dhabi Air Expo 2024"><figcaption data-en="Abu Dhabi Air Expo 2024 — “Sustainability as the Future of Air Mobility” panel ↗" data-ar="معرض أبوظبي للطيران 2024 — جلسة «الاستدامة كمستقبل لحركة الطيران» ↗">Abu Dhabi Air Expo 2024 — “Sustainability as the Future of Air Mobility” panel ↗</figcaption></a>
+<a class="tall" href="https://www.instagram.com/reel/DPouiXok_D7/" target="_blank" rel="noopener"><img src="assets/ig-vertiexpo-podium.jpg" alt="Fadi Elamin presenting at VertiExpo Dubai 2025"><figcaption data-en="VertiExpo Dubai 2025 — keynote presentation ↗" data-ar="VertiExpo دبي 2025 — عرض تقديمي ↗">VertiExpo Dubai 2025 — keynote presentation ↗</figcaption></a>
+<a class="tall" href="https://www.instagram.com/reel/DPouiXok_D7/" target="_blank" rel="noopener"><img src="assets/ig-vertiexpo-talk.jpg" alt="Fadi Elamin speaking on startups and investment in the drone ecosystem, VertiExpo Dubai"><figcaption data-en="Startups &amp; investment in the drone ecosystem ↗" data-ar="الشركات الناشئة والاستثمار في منظومة الدرون ↗">Startups &amp; investment in the drone ecosystem ↗</figcaption></a>
+<a href="https://www.instagram.com/p/DCorQzjoB-w/" target="_blank" rel="noopener"><img src="assets/ig-airexpo-award.jpg" alt="Fadi Elamin receiving recognition at Abu Dhabi Air Expo 2024"><figcaption data-en="Recognition at Abu Dhabi Air Expo ↗" data-ar="تكريم في معرض أبوظبي للطيران ↗">Recognition at Abu Dhabi Air Expo ↗</figcaption></a>
+<a href="https://www.instagram.com/p/DCorQzjoB-w/" target="_blank" rel="noopener"><img src="assets/ig-airexpo-group.jpg" alt="Panel speakers group photo, Abu Dhabi Air Expo 2024"><figcaption data-en="With fellow panelists — Boeing, Honeywell, AAMI ↗" data-ar="مع زملاء الجلسة — Boeing وHoneywell وAAMI ↗">With fellow panelists — Boeing, Honeywell, AAMI ↗</figcaption></a>
+<a href="https://www.instagram.com/p/DCorQzjoB-w/" target="_blank" rel="noopener"><img src="assets/ig-airexpo-wide.jpg" alt="Abu Dhabi Air Expo 2024 panel session"><figcaption data-en="Air Expo Abu Dhabi — panel session ↗" data-ar="معرض أبوظبي للطيران — الجلسة الحوارية ↗">Air Expo Abu Dhabi — panel session ↗</figcaption></a>
+</div><div class="rows">
 <div class="row"><div class="when">AIR EXPO ABU DHABI 2024</div><h3 data-en="Panelist, “The Future of Aviation”" data-ar="متحدث في جلسة مستقبل الطيران">Panelist, “The Future of Aviation”</h3><p data-en="Advanced air mobility, drones and electric aircraft, alongside Boeing and Honeywell." data-ar="التنقل الجوي المتقدم والدرون والطائرات الكهربائية، إلى جانب Boeing وHoneywell.">Advanced air mobility, drones and electric aircraft, alongside Boeing and Honeywell.</p></div>
 <div class="row"><div class="when">IDEX — ABU DHABI</div><h3 data-en="International Defence Exhibition" data-ar="المعرض الدولي للدفاع">International Defence Exhibition</h3><p data-en="Participant and speaker." data-ar="مشارك ومتحدث في المعرض الدولي للدفاع.">Participant and speaker.</p></div>
 <div class="row"><div class="when">MOBILITY LIVE ME</div><h3 data-en="Driving EV Adoption" data-ar="تسريع تبني المركبات الكهربائية">Driving EV Adoption</h3><p data-en="Panelist." data-ar="متحدث في الجلسة.">Panelist.</p></div>
