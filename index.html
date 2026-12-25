@@ -166,6 +166,22 @@ h1{font-size:clamp(58px,16vw,82px)}
 .sicons{position:static;margin:0 5vw 22px}
 }
 .sicons svg{width:24px;height:24px;display:block}.socialgrid .slogo{width:34px;height:34px;display:block;margin-bottom:14px}footer .fsocial svg{width:20px;height:20px;vertical-align:-4px;margin-inline-end:6px}
+
+/* signature + vision message */
+.portrait .signature{position:absolute;z-index:4;bottom:26px;inset-inline-end:5%;width:min(240px,42%);height:auto;object-fit:contain;filter:drop-shadow(0 2px 10px rgba(0,0,0,.75));animation:none;mix-blend-mode:normal;opacity:.96}
+.vision{background:#000;color:#fff;max-width:none;padding:78px 4vw}
+.vision .in{max-width:1180px;margin:auto;text-align:center}
+.vision .label{justify-content:center}.vision .label::after{display:none}
+.vision blockquote{font-family:Fraunces,Amiri,serif;font-size:clamp(28px,3.6vw,52px);line-height:1.45;font-weight:650;margin:26px auto 24px;max-width:1080px}
+.vision p{color:#ccc;max-width:920px;margin:auto;font-size:clamp(17px,1.5vw,20px);line-height:1.95}
+.vision .sig{width:190px;height:auto;object-fit:contain;margin:30px auto 0}
+@media(max-width:850px){.portrait .signature{bottom:16px;width:150px}.vision{padding:58px 5vw}}
+
+.portrait.cutout img.signature{width:min(230px,40%)!important;height:auto!important;inset-inline-start:auto;inset-inline-end:5%;bottom:24px;object-fit:contain}
+.rolelogo{display:flex;align-items:center;min-height:58px;margin-top:16px}
+.rolelogo img{width:auto;height:auto;max-width:190px;max-height:56px;object-fit:contain;filter:grayscale(1) contrast(1.05)}
+.rolelogo.wordmark{font-family:Fraunces,Amiri,serif;font-weight:850;letter-spacing:.16em;font-size:19px;border:2px solid #111;padding:10px 14px;display:inline-flex}
+.rolelogo.wordmark small{font-family:Inter,sans-serif;font-size:9px;letter-spacing:.3em;margin-inline-start:10px;opacity:.65}
 </style></head><body>
 <nav><span class="brand" data-en="FADI ELAMIN" data-ar="فادي الأمين">FADI ELAMIN</span>
 <div class="links">
@@ -178,13 +194,20 @@ h1{font-size:clamp(58px,16vw,82px)}
 <h1><span style="-webkit-text-stroke:0;color:#fff" data-en="Fadi" data-ar="فادي">Fadi</span><span data-en="Elamin" data-ar="الأمين">Elamin</span></h1>
 <p class="lead" data-en="Founder &amp; CEO of My Skies Aviation since 2020. 12+ years across the UAE, the Middle East and Africa — from flying drones in the field to leading firefighting and marine-rescue drone programmes and advising civil aviation authorities on BVLOS and UTM/U-Space." data-ar="المؤسس والرئيس التنفيذي لـ My Skies Aviation منذ 2020. أكثر من 12 عاماً في الإمارات والشرق الأوسط وأفريقيا: من تشغيل الدرون ميدانياً إلى قيادة مشاريع درون الإطفاء والإنقاذ البحري، وتقديم الاستشارات لهيئات الطيران المدني في BVLOS وUTM/U-Space.">Founder &amp; CEO of My Skies Aviation since 2020. 12+ years across the UAE, the Middle East and Africa — from flying drones in the field to leading firefighting and marine-rescue drone programmes and advising civil aviation authorities on BVLOS and UTM/U-Space.</p>
 <div class="cta"><a href="#contact" data-en="Book a consultation" data-ar="احجز استشارة">Book a consultation</a><a href="#innovation" data-en="Explore AI work" data-ar="اكتشف الذكاء الاصطناعي">Explore AI work</a></div></div>
-<div class="portrait cutout"><img src="assets/f-hero-cutout.jpg" alt="Fadi Elamin, Founder and CEO of My Skies Aviation"></div>
+<div class="portrait cutout"><img src="assets/f-hero-cutout.jpg" alt="Fadi Elamin, Founder and CEO of My Skies Aviation"><img class="signature" src="assets/f-signature-white.png" alt="Fadi Elamin signature"></div>
 <div class="sicons" aria-label="Social media"><a href="https://www.instagram.com/fadiamiin/" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.4" fill="currentColor"/></svg></a><a href="https://www.tiktok.com/@fadiamiin" target="_blank" rel="noopener" title="TikTok" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.4 2.2 1.8 3.6 4.1 3.9v3c-1.6 0-3-.5-4.1-1.3v6.6c0 3.5-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.2 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-3 .8-3 2.4 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.1 2.7-3V3h3.1z"/></svg></a><a href="https://www.linkedin.com/company/myskiesaviation/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.7 4.8 6.1V21h-4v-5.5c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21H9z"/></svg></a><a href="https://www.facebook.com/myskiesworld" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8h3V4.5h-3c-2.2 0-4 1.8-4 4V11H7v3.5h3V21h3.5v-6.5h3l.5-3.5h-3.5V8.7c0-.4.3-.7.5-.7z"/></svg></a><a href="https://www.instagram.com/almajaalcast/" target="_blank" rel="noopener" title="Al-Majaal on Instagram" aria-label="Al-Majaal on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.4" fill="currentColor"/></svg></a></div><div class="stats">
 <div><b>12+</b><span data-en="Years in aviation &amp; technology" data-ar="سنة خبرة في الطيران والتقنية">Years in aviation &amp; technology</span></div>
 <div><b>20+</b><span data-en="Countries reached by My Skies" data-ar="دولة وصلتها حلول My Skies">Countries reached by My Skies</span></div>
 <div><b>7</b><span data-en="UAV platform families" data-ar="عائلات منصات UAV">UAV platform families</span></div></div></header>
 
 <div class="marquee"><div>IDEX ABU DHABI · DUBAI AIRSHOW · AIR EXPO ABU DHABI · INTERSEC · GULF FLIGHT SAFETY ASSOCIATION · MOBILITY LIVE ME · GLOBAL INVESTMENT IN AVIATION SUMMIT · IDEX ABU DHABI · DUBAI AIRSHOW · AIR EXPO ABU DHABI · INTERSEC · GULF FLIGHT SAFETY ASSOCIATION · MOBILITY LIVE ME · GLOBAL INVESTMENT IN AVIATION SUMMIT ·&nbsp;</div></div>
+
+<section class="vision" id="vision"><div class="in">
+<div class="label" data-en="My vision" data-ar="رؤيتي">My vision</div>
+<blockquote data-en="“Drones and aviation innovation should serve people — used well, they save time, protect lives and open doors that were closed.”" data-ar="«الدرون وابتكار الطيران لازم يخدموا الناس — إذا استخدمناهم صح، بيوفروا الوقت، وبيحموا الأرواح، وبيفتحوا أبواب كانت مقفولة.»">“Drones and aviation innovation should serve people — used well, they save time, protect lives and open doors that were closed.”</blockquote>
+<p data-en="That is what brought me into this field, and it is still my goal: to leave a real impact and build something big that benefits people. I keep directing my ideas toward that purpose. Success is born from learning, experience and innovation — and no work is complete without the right team, one mind and one spirit." data-ar="ده السبب الخلاني أدخل المجال ده، ولسه هدفي: أترك أثر حقيقي وأعمل حاجة كبيرة تفيد الناس، ودايماً أوجّه أفكاري للحاجة دي. النجاح بيجي من التعلّم والتجربة والابتكار — والشغل ما بيكمل إلا بالفريق الصح، عقل واحد وروح فريق واحدة.">That is what brought me into this field, and it is still my goal: to leave a real impact and build something big that benefits people. I keep directing my ideas toward that purpose. Success is born from learning, experience and innovation — and no work is complete without the right team, one mind and one spirit.</p>
+<img class="sig" src="assets/f-signature-white.png" alt="Fadi Elamin signature">
+</div></section>
 
 <section id="short"><div class="label" data-en="In 30 seconds" data-ar="باختصار">In 30 seconds</div>
 <h2 data-en="The short version" data-ar="باختصار">The short version</h2><div class="grid">
@@ -199,7 +222,7 @@ h1{font-size:clamp(58px,16vw,82px)}
 <h2 data-en="Aviation × Strategy" data-ar="الطيران والدرون × الاستراتيجية">Aviation × Strategy</h2>
 <p class="big dropcap" data-en="I started as a drone operator in the field, went on to lead marine-rescue and firefighting drone programmes with UAE Civil Defense, and today run My Skies Aviation, a UAV systems integrator and aviation consultancy based in Dubai." data-ar="بدأت مشغّلاً للدرون في الميدان، ثم قدت مشاريع درون الإنقاذ البحري والإطفاء مع الدفاع المدني في الإمارات، واليوم أقود My Skies Aviation كمكامل أنظمة UAV واستشارات طيران من دبي.">I started as a drone operator in the field, went on to lead marine-rescue and firefighting drone programmes with UAE Civil Defense, and today run My Skies Aviation, a UAV systems integrator and aviation consultancy based in Dubai.</p>
 <p class="big" style="margin-top:22px;color:#bbb" data-en="I work with government, defense and private organisations that want to turn technology into real operational capability: define the mission, choose the system, build the regulatory framework, and train the team until it flies." data-ar="أعمل مع الجهات الحكومية والعسكرية والشركات التي تريد أن تحوّل التقنية إلى قدرة تشغيلية حقيقية: نحدد المهمة، نختار المنظومة، نبني الإطار التنظيمي، وندرّب الفريق حتى يطير.">I work with government, defense and private organisations that want to turn technology into real operational capability: define the mission, choose the system, build the regulatory framework, and train the team until it flies.</p></div>
-<figure class="ph"><img src="assets/f-stage.jpg" alt="Fadi Elamin in the field"><figcaption data-en="In the field — where every programme is proven." data-ar="من الميدان — حيث تُثبت كل المشاريع جدارتها.">In the field — where every programme is proven.</figcaption></figure></div>
+<figure class="ph"><img src="assets/f-strategy-bw.jpg" alt="Fadi Elamin — aviation and strategy" style="filter:grayscale(1)"><figcaption data-en="Aviation × Strategy — thinking beyond the flight." data-ar="الطيران × الاستراتيجية — تفكير أبعد من الرحلة.">Aviation × Strategy — thinking beyond the flight.</figcaption></figure></div>
 <div class="timeline">
 <div><b data-en="2011 — Khartoum" data-ar="2011 — الخرطوم">2011 — Khartoum</b><p data-en="My first company in events, and project manager at Bata." data-ar="أول شركة خاصة بي في تنظيم الفعاليات، ومدير مشاريع في Bata.">My first company in events, and project manager at Bata.</p></div>
 <div><b data-en="2015 — Dubai" data-ar="2015 — دبي">2015 — Dubai</b><p data-en="Drone operator, then UAV and anti-UAV projects manager." data-ar="مشغّل درون، ثم مدير مشاريع UAV ومكافحة الدرون.">Drone operator, then UAV and anti-UAV projects manager.</p></div>
@@ -209,26 +232,26 @@ h1{font-size:clamp(58px,16vw,82px)}
 <section id="track"><div class="label" data-en="Track record" data-ar="سجل الإنجازات">Track record</div>
 <h2 data-en="Programmes &amp; roles" data-ar="سجل الإنجازات">Programmes &amp; roles</h2><div class="rows">
 <div class="row"><div class="when">2020 — <span data-en="NOW" data-ar="الآن">NOW</span></div>
-<h3><span data-en="Founder &amp; CEO" data-ar="المؤسس والرئيس التنفيذي">Founder &amp; CEO</span><small>My Skies Aviation</small></h3>
+<h3><span data-en="Founder &amp; CEO" data-ar="المؤسس والرئيس التنفيذي">Founder &amp; CEO</span><small>My Skies Aviation</small><span class="rolelogo"><img src="assets/logo-myskies-bw.png" alt="My Skies Aviation logo"></span></h3>
 <ul><li data-en="UAV systems integrator and aviation consultancy across six integrated units" data-ar="مكامل أنظمة UAV واستشارات طيران بست وحدات أعمال متكاملة">UAV systems integrator and aviation consultancy across six integrated units</li>
 <li data-en="Aviation, drone and training solutions delivered to 20+ countries" data-ar="حلول طيران ودرون وتدريب وصلت إلى أكثر من 20 دولة">Aviation, drone and training solutions delivered to 20+ countries</li>
 <li data-en="10% of annual turnover reinvested in R&amp;D with universities" data-ar="10% من الإيرادات السنوية تُعاد للبحث والتطوير مع الجامعات">10% of annual turnover reinvested in R&amp;D with universities</li>
 <li data-en="Tactical drone-pilot and counter-UAV training with CRI Tactical Drone Academy (USA)" data-ar="تدريب تكتيكي لطياري الدرون ومكافحة الدرون بالشراكة مع CRI (الولايات المتحدة)">Tactical drone-pilot and counter-UAV training with CRI Tactical Drone Academy (USA)</li></ul></div>
 <div class="row"><div class="when">2015 — 2021</div>
-<h3><span data-en="Operator → Projects Manager" data-ar="من مشغّل درون إلى مدير مشاريع">Operator → Projects Manager</span><small>Knowledge Technology Systems, Dubai</small></h3>
+<h3><span data-en="Operator → Projects Manager" data-ar="من مشغّل درون إلى مدير مشاريع">Operator → Projects Manager</span><small>Knowledge Technology Systems, Dubai</small><span class="rolelogo"><img src="assets/logo-kts.png" alt="Knowledge Technology Systems logo"></span></h3>
 <ul><li data-en="Led marine-rescue and firefighting drone programmes with UAE Civil Defense" data-ar="قيادة مشاريع درون الإنقاذ البحري والإطفاء مع الدفاع المدني الإماراتي">Led marine-rescue and firefighting drone programmes with UAE Civil Defense</li>
 <li data-en="Industrial, military and police drones, and anti-UAV systems" data-ar="درون صناعية وعسكرية وشرطية وأنظمة مكافحة الدرون">Industrial, military and police drones, and anti-UAV systems</li>
 <li data-en="Owned projects end to end: scope, budget, vendors and delivery" data-ar="إدارة المشاريع من النطاق والميزانية حتى التسليم">Owned projects end to end: scope, budget, vendors and delivery</li></ul></div>
 <div class="row"><div class="when">2019 — <span data-en="NOW" data-ar="الآن">NOW</span></div>
-<h3><span data-en="Senior Aviation Consultant" data-ar="مستشار أول للطيران والأعمال">Senior Aviation Consultant</span><small>MENAHORN Consult UAE</small></h3>
+<h3><span data-en="Senior Aviation Consultant" data-ar="مستشار أول للطيران والأعمال">Senior Aviation Consultant</span><small>MENAHORN Consult UAE</small><span class="rolelogo wordmark">MENAHORN<small>CONSULT</small></span></h3>
 <ul><li data-en="Specialist aviation and business consultancy" data-ar="استشارات متخصصة في الطيران والأعمال">Specialist aviation and business consultancy</li>
 <li data-en="Produced 36% annual profit increases" data-ar="زيادة سنوية في الأرباح بنسبة 36%">Produced 36% annual profit increases</li></ul></div>
 <div class="row"><div class="when">2018 — <span data-en="NOW" data-ar="الآن">NOW</span></div>
-<h3><span data-en="Regional Director" data-ar="المدير الإقليمي">Regional Director</span></h3>
+<h3><span data-en="Regional Director" data-ar="المدير الإقليمي">Regional Director</span><small>Oxford Aerospace Academy — UAE &amp; MENA</small><span class="rolelogo"><img src="assets/logo-oxford.png" alt="Oxford Aerospace Academy logo"></span></h3>
 <ul><li data-en="Represents the academy and builds partnerships with education institutions" data-ar="تمثيل الأكاديمية وبناء الشراكات مع المؤسسات التعليمية">Represents the academy and builds partnerships with education institutions</li>
 <li data-en="Member of the International Directors Board" data-ar="عضو مجلس المديرين الدولي">Member of the International Directors Board</li></ul></div>
 <div class="row"><div class="when">2021 — <span data-en="NOW" data-ar="الآن">NOW</span></div>
-<h3><span data-en="Managing Director" data-ar="المدير العام">Managing Director</span></h3>
+<h3><span data-en="Managing Director" data-ar="المدير العام">Managing Director</span><small>Out of the Box Technologies</small><span class="rolelogo"><img src="assets/logo-outofthebox.png" alt="Out of the Box Technologies logo"></span></h3>
 <ul><li data-en="Generated and exceeded regional revenue goals" data-ar="تحقيق أهداف الإيرادات الإقليمية وتجاوزها">Generated and exceeded regional revenue goals</li>
 <li data-en="Developed future product offerings from in-depth market research" data-ar="تطوير منتجات مستقبلية مبنية على أبحاث السوق">Developed future product offerings from in-depth market research</li></ul></div>
 </div></section>
@@ -356,7 +379,7 @@ h1{font-size:clamp(58px,16vw,82px)}
 <button data-img="assets/ig-airexpo-panel.jpg" data-cap-en="Speaker — Abu Dhabi Air Expo 2024 panel." data-cap-ar="متحدث — جلسة معرض أبوظبي للطيران 2024."><img src="assets/ig-airexpo-panel.jpg" alt=""></button>
 <button data-img="assets/ig-airexpo-award.jpg" data-cap-en="Recognition — Abu Dhabi Air Expo 2024." data-cap-ar="تكريم — معرض أبوظبي للطيران 2024."><img src="assets/ig-airexpo-award.jpg" alt=""></button>
 <button data-img="assets/ig-vertiexpo-podium.jpg" data-cap-en="Presenting — VertiExpo Dubai 2025." data-cap-ar="عرض تقديمي — VertiExpo دبي 2025."><img src="assets/ig-vertiexpo-podium.jpg" alt=""></button>
-<button data-img="assets/f-booth.jpg" data-cap-en="Exhibitions and demonstrations." data-cap-ar="المعارض والعروض."><img src="assets/f-booth.jpg" alt=""></button>
+<button data-img="assets/f-booth.jpg" data-cap-en="My Skies Aviation booth — exhibitions and demonstrations." data-cap-ar="جناح My Skies Aviation — المعارض والعروض."><img src="assets/f-booth.jpg" alt=""></button>
 <button data-img="assets/p7.jpg" data-cap-en="Counter-UAV equipment." data-cap-ar="معدات مكافحة الدرون."><img src="assets/p7.jpg" alt=""></button>
 </div></div></section>
 
