@@ -138,6 +138,28 @@ section h2,section h3,.marquee,.dek,summary{font-family:Fraunces,Amiri,serif}
 footer .fsocial{display:flex;gap:16px;flex-wrap:wrap}
 footer .fsocial a{text-decoration:underline;text-underline-offset:4px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.portrait.cutout{background:#000}.portrait.cutout img{object-fit:contain;object-position:center bottom;filter:grayscale(1);mix-blend-mode:screen;transform:scale(1.02)}
+.sicons{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.sicons a{width:46px;height:46px;border:2px solid currentColor;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:13px;transition:.3s}.sicons a:hover{background:#fff;color:#000;transform:translateY(-3px)}
+.myskieslinks{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.myskieslinks a{border:1.5px solid currentColor;border-radius:999px;padding:10px 18px;font-weight:800}
+/* magazine-cover balance: portrait and masthead share the cover */
+.hero{grid-template-columns:minmax(0,.98fr) minmax(0,1.02fr);grid-template-rows:minmax(0,1fr) auto;min-height:100svh}
+.hcopy{align-self:center;padding:9vh 2vw 2vh 4vw}
+h1{font-size:clamp(68px,8.6vw,138px);line-height:.9;margin:14px 0 18px}
+.lead{font-size:clamp(17px,1.35vw,20px);line-height:1.7;max-width:600px}
+.cta{margin-top:26px}
+.portrait{min-height:0;height:100%}
+.portrait.cutout img{animation:none;position:absolute;bottom:0;inset-inline-start:-9%;width:106%;height:94%;max-width:none;object-fit:contain;object-position:center bottom;transform:none}
+.sicons{position:absolute;z-index:3;inset-inline-start:4vw;bottom:118px;margin:0}
+@media(max-width:850px){
+.hero{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto}
+.portrait{min-height:54svh;height:54svh}
+.portrait.cutout img{width:104%;height:98%;inset-inline-start:-2%}
+.hcopy{padding:4vh 5vw 5vh}
+h1{font-size:clamp(58px,16vw,82px)}
+.lead{font-size:17px}
+.sicons{position:static;margin:0 5vw 22px}
+}
+.sicons svg{width:24px;height:24px;display:block}.socialgrid .slogo{width:34px;height:34px;display:block;margin-bottom:14px}footer .fsocial svg{width:20px;height:20px;vertical-align:-4px;margin-inline-end:6px}
 </style></head><body>
 <nav><span class="brand" data-en="FADI ELAMIN" data-ar="فادي الأمين">FADI ELAMIN</span>
 <div class="links">
@@ -150,8 +172,8 @@ footer .fsocial a{text-decoration:underline;text-underline-offset:4px}
 <h1><span style="-webkit-text-stroke:0;color:#fff" data-en="Fadi" data-ar="فادي">Fadi</span><span data-en="Elamin" data-ar="الأمين">Elamin</span></h1>
 <p class="lead" data-en="Founder &amp; CEO of My Skies Aviation since 2020. 12+ years across the UAE, the Middle East and Africa — from flying drones in the field to leading firefighting and marine-rescue drone programmes and advising civil aviation authorities on BVLOS and UTM/U-Space." data-ar="المؤسس والرئيس التنفيذي لـ My Skies Aviation منذ 2020. أكثر من 12 عاماً في الإمارات والشرق الأوسط وأفريقيا: من تشغيل الدرون ميدانياً إلى قيادة مشاريع درون الإطفاء والإنقاذ البحري، وتقديم الاستشارات لهيئات الطيران المدني في BVLOS وUTM/U-Space.">Founder &amp; CEO of My Skies Aviation since 2020. 12+ years across the UAE, the Middle East and Africa — from flying drones in the field to leading firefighting and marine-rescue drone programmes and advising civil aviation authorities on BVLOS and UTM/U-Space.</p>
 <div class="cta"><a href="#contact" data-en="Book a consultation" data-ar="احجز استشارة">Book a consultation</a><a href="#innovation" data-en="Explore AI work" data-ar="اكتشف الذكاء الاصطناعي">Explore AI work</a></div></div>
-<div class="portrait"><img src="assets/f-event.jpeg" alt="Fadi Elamin, Founder and CEO of My Skies Aviation"></div>
-<div class="stats">
+<div class="portrait cutout"><img src="assets/f-hero-cutout.jpg" alt="Fadi Elamin, Founder and CEO of My Skies Aviation"></div>
+<div class="sicons" aria-label="Social media"><a href="https://www.instagram.com/fadiamiin/" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.4" fill="currentColor"/></svg></a><a href="https://www.tiktok.com/@fadiamiin" target="_blank" rel="noopener" title="TikTok" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.4 2.2 1.8 3.6 4.1 3.9v3c-1.6 0-3-.5-4.1-1.3v6.6c0 3.5-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.2 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-3 .8-3 2.4 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.1 2.7-3V3h3.1z"/></svg></a><a href="https://www.linkedin.com/company/myskiesaviation/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.7 4.8 6.1V21h-4v-5.5c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21H9z"/></svg></a><a href="https://www.facebook.com/myskiesworld" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8h3V4.5h-3c-2.2 0-4 1.8-4 4V11H7v3.5h3V21h3.5v-6.5h3l.5-3.5h-3.5V8.7c0-.4.3-.7.5-.7z"/></svg></a><a href="https://www.instagram.com/almajaalcast/" target="_blank" rel="noopener" title="Al-Majaal on Instagram" aria-label="Al-Majaal on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.4" fill="currentColor"/></svg></a></div><div class="stats">
 <div><b>12+</b><span data-en="Years in aviation &amp; technology" data-ar="سنة خبرة في الطيران والتقنية">Years in aviation &amp; technology</span></div>
 <div><b>20+</b><span data-en="Countries reached by My Skies" data-ar="دولة وصلتها حلول My Skies">Countries reached by My Skies</span></div>
 <div><b>7</b><span data-en="UAV platform families" data-ar="عائلات منصات UAV">UAV platform families</span></div></div></header>
@@ -236,11 +258,11 @@ footer .fsocial a{text-decoration:underline;text-underline-offset:4px}
 <button data-g="ai" data-p="ai2" data-en="IoT · Sensors" data-ar="إنترنت الأشياء">IoT · Sensors</button>
 <button data-g="ai" data-p="ai3" data-en="Blockchain · Data" data-ar="البلوك تشين">Blockchain · Data</button>
 <button data-g="ai" data-p="ai4" data-en="Autonomy · BVLOS" data-ar="التشغيل الذاتي">Autonomy · BVLOS</button></div>
-<div class="panel on" id="ai1"><div class="pimg"><img src="assets/p2.jpg" alt="AI vision drone operations"></div><div class="pbody">
+<div class="panel on" id="ai1"><div class="pimg"><img src="assets/drive-ai.jpg" alt="AI vision drone operations"></div><div class="pbody">
 <div class="stage">AI · VISION</div><h3 data-en="Artificial intelligence" data-ar="الذكاء الاصطناعي">Artificial intelligence</h3>
 <p data-en="Computer vision to detect and classify targets, and multispectral analysis for precision agriculture." data-ar="رؤية حاسوبية لكشف الأهداف وتصنيفها، وتحليل الصور متعددة الأطياف في الزراعة الدقيقة.">Computer vision to detect and classify targets, and multispectral analysis for precision agriculture.</p>
 <div class="pipe"><span data-en="Sense" data-ar="رصد">Sense</span><i>→</i><span data-en="Detect" data-ar="كشف">Detect</span><i>→</i><span data-en="Classify" data-ar="تصنيف">Classify</span><i>→</i><span data-en="Decide" data-ar="قرار">Decide</span></div></div></div>
-<div class="panel" id="ai2"><div class="pimg"><img src="assets/p18.jpg" alt="Connected drone and sensor network"></div><div class="pbody">
+<div class="panel" id="ai2"><div class="pimg"><img src="assets/drive-iot.jpg" alt="Connected drone and sensor network"></div><div class="pbody">
 <div class="stage">IOT · SENSORS</div><h3 data-en="Internet of things" data-ar="إنترنت الأشياء">Internet of things</h3>
 <p data-en="Drones, docks and ground sensors linked into one monitoring network for smart cities and sites." data-ar="ربط الدرون والمحطات والحساسات الأرضية في منظومة مراقبة واحدة للمدن الذكية والمنشآت.">Drones, docks and ground sensors linked into one monitoring network for smart cities and sites.</p>
 <div class="pipe"><span data-en="Connect" data-ar="ربط">Connect</span><i>→</i><span data-en="Monitor" data-ar="مراقبة">Monitor</span><i>→</i><span data-en="Alert" data-ar="تنبيه">Alert</span><i>→</i><span data-en="Respond" data-ar="استجابة">Respond</span></div></div></div>
@@ -248,7 +270,7 @@ footer .fsocial a{text-decoration:underline;text-underline-offset:4px}
 <div class="stage">BLOCKCHAIN · DATA</div><h3 data-en="Blockchain" data-ar="البلوك تشين">Blockchain</h3>
 <p data-en="Trusted flight and data records that support compliance and remote ID." data-ar="سجلات رحلات وبيانات موثوقة تدعم الامتثال والتعريف عن بعد.">Trusted flight and data records that support compliance and remote ID.</p>
 <div class="pipe"><span data-en="Record" data-ar="تسجيل">Record</span><i>→</i><span data-en="Verify" data-ar="تحقق">Verify</span><i>→</i><span data-en="Comply" data-ar="امتثال">Comply</span></div></div></div>
-<div class="panel" id="ai4"><div class="pimg"><img src="assets/p5.jpg" alt="Drone-in-a-box autonomous operations"></div><div class="pbody">
+<div class="panel" id="ai4"><div class="pimg"><img src="assets/drive-autonomy.jpg" alt="Drone-in-a-box autonomous operations"></div><div class="pbody">
 <div class="stage">AUTONOMY · BVLOS</div><h3 data-en="Autonomy" data-ar="التشغيل الذاتي">Autonomy</h3>
 <p data-en="Drone-in-a-box docks and BVLOS operations that launch, recover and recharge without an on-site pilot." data-ar="محطات Drone-in-a-Box وعمليات BVLOS تُطلق الدرون وتستعيده وتشحنه دون طيار في الموقع.">Drone-in-a-box docks and BVLOS operations that launch, recover and recharge without an on-site pilot.</p>
 <div class="pipe"><span data-en="Launch" data-ar="إطلاق">Launch</span><i>→</i><span data-en="Fly BVLOS" data-ar="طيران BVLOS">Fly BVLOS</span><i>→</i><span data-en="Recover" data-ar="استعادة">Recover</span><i>→</i><span data-en="Recharge" data-ar="شحن">Recharge</span></div></div></div>
@@ -274,7 +296,7 @@ footer .fsocial a{text-decoration:underline;text-underline-offset:4px}
 <div class="panel" id="m3"><div class="pimg"><img src="assets/p6.jpg" alt="Assembly"></div><div class="pbody"><div class="stage"><span data-en="Stage" data-ar="المرحلة">Stage</span> 03 / 06</div>
 <h3 data-en="Assembly" data-ar="التجميع">Assembly</h3><p data-en="Structured assembly processes drawing on Factory 4.0 principles, from components to a complete aircraft." data-ar="عمليات تجميع منظمة بمبادئ Factory 4.0، من المكونات إلى طائرة كاملة.">Structured assembly processes drawing on Factory 4.0 principles, from components to a complete aircraft.</p>
 <ul><li data-en="Documented production processes" data-ar="عمليات إنتاج موثقة">Documented production processes</li><li data-en="Component traceability" data-ar="تتبع المكونات">Component traceability</li></ul></div></div>
-<div class="panel" id="m4"><div class="pimg"><img src="assets/p8.jpg" alt="Systems integration"></div><div class="pbody"><div class="stage"><span data-en="Stage" data-ar="المرحلة">Stage</span> 04 / 06</div>
+<div class="panel" id="m4"><div class="pimg"><img src="assets/drive-integration.jpg" alt="Systems integration"></div><div class="pbody"><div class="stage"><span data-en="Stage" data-ar="المرحلة">Stage</span> 04 / 06</div>
 <h3 data-en="Integration" data-ar="التكامل">Integration</h3><p data-en="Payloads, sensors, communications and ground control integrated and calibrated as one operational system." data-ar="الحمولات والحساسات والاتصالات والتحكم الأرضي تُكامل وتُعاير كمنظومة تشغيلية واحدة.">Payloads, sensors, communications and ground control integrated and calibrated as one operational system.</p>
 <ul><li data-en="Sensor and payload integration" data-ar="تكامل الحساسات والحمولات">Sensor and payload integration</li><li data-en="Ground station and C2 setup" data-ar="إعداد المحطة الأرضية والقيادة والسيطرة">Ground station and C2 setup</li></ul></div></div>
 <div class="panel" id="m5"><div class="pimg"><img src="assets/p17.jpg" alt="Quality and flight testing"></div><div class="pbody"><div class="stage"><span data-en="Stage" data-ar="المرحلة">Stage</span> 05 / 06</div>
@@ -323,6 +345,8 @@ footer .fsocial a{text-decoration:underline;text-underline-offset:4px}
 <button data-img="assets/f-stage.jpg" data-cap-en="In the field with the team." data-cap-ar="في الميدان مع الفريق."><img src="assets/f-stage.jpg" alt=""></button>
 <button data-img="assets/p2.jpg" data-cap-en="Field operations." data-cap-ar="تشغيل ميداني."><img src="assets/p2.jpg" alt=""></button>
 <button data-img="assets/f-summit.jpg" data-cap-en="At international summits." data-cap-ar="في القمم الدولية."><img src="assets/f-summit.jpg" alt=""></button>
+<button data-img="assets/ig-speaking.jpg" data-cap-en="Speaking — Bridging Gaps." data-cap-ar="متحدثاً — Bridging Gaps."><img src="assets/ig-speaking.jpg" alt=""></button>
+<button data-img="assets/ig-vertiexpo.jpg" data-cap-en="Conference speaker — VertiExpo Dubai." data-cap-ar="متحدث مؤتمر — VertiExpo دبي."><img src="assets/ig-vertiexpo.jpg" alt=""></button>
 <button data-img="assets/f-booth.jpg" data-cap-en="Exhibitions and demonstrations." data-cap-ar="المعارض والعروض."><img src="assets/f-booth.jpg" alt=""></button>
 <button data-img="assets/p7.jpg" data-cap-en="Counter-UAV equipment." data-cap-ar="معدات مكافحة الدرون."><img src="assets/p7.jpg" alt=""></button>
 </div></div></section>
@@ -384,12 +408,12 @@ footer .fsocial a{text-decoration:underline;text-underline-offset:4px}
 <h2 data-en="Social media &amp; videos" data-ar="حساباتي والفيديوهات">Social media &amp; videos</h2>
 <p class="dek" data-en="All accounts in one place — tap any card or video to open it directly." data-ar="كل الحسابات في مكان واحد — اضغط أي بطاقة أو فيديو ليفتح مباشرة.">All accounts in one place — tap any card or video to open it directly.</p>
 <div class="socialgrid">
-<a href="https://www.instagram.com/fadiamiin/" target="_blank" rel="noopener"><b>Instagram ↗</b><span>@fadiamiin</span></a>
-<a href="https://www.instagram.com/myskiesworld/" target="_blank" rel="noopener"><b>My Skies ↗</b><span>Instagram · @myskiesworld</span></a>
-<a href="https://www.instagram.com/almajaalcast/" target="_blank" rel="noopener"><b>Al-Majaal ↗</b><span>Instagram · @almajaalcast</span></a>
-<a href="https://www.facebook.com/myskiesworld" target="_blank" rel="noopener"><b>Facebook ↗</b><span>My Skies Aviation</span></a>
-<a href="https://www.linkedin.com/company/myskiesaviation/" target="_blank" rel="noopener"><b>LinkedIn ↗</b><span>My Skies Aviation</span></a>
-<a href="https://www.tiktok.com/@fadiamiin" target="_blank" rel="noopener"><b>TikTok ↗</b><span>@fadiamiin</span></a>
+<a href="https://www.instagram.com/fadiamiin/" target="_blank" rel="noopener"><span class="slogo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.4" fill="currentColor"/></svg></span><b>Instagram ↗</b><span>@fadiamiin</span></a>
+<a href="https://www.instagram.com/myskiesworld/" target="_blank" rel="noopener"><span class="slogo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.4" fill="currentColor"/></svg></span><b>My Skies ↗</b><span>Instagram · @myskiesworld</span></a>
+<a href="https://www.instagram.com/almajaalcast/" target="_blank" rel="noopener"><span class="slogo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.4" fill="currentColor"/></svg></span><b>Al-Majaal ↗</b><span>Instagram · @almajaalcast</span></a>
+<a href="https://www.facebook.com/myskiesworld" target="_blank" rel="noopener"><span class="slogo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8h3V4.5h-3c-2.2 0-4 1.8-4 4V11H7v3.5h3V21h3.5v-6.5h3l.5-3.5h-3.5V8.7c0-.4.3-.7.5-.7z"/></svg></span><b>Facebook ↗</b><span>My Skies Aviation</span></a>
+<a href="https://www.linkedin.com/company/myskiesaviation/" target="_blank" rel="noopener"><span class="slogo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.7 4.8 6.1V21h-4v-5.5c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21H9z"/></svg></span><b>LinkedIn ↗</b><span>My Skies Aviation</span></a>
+<a href="https://www.tiktok.com/@fadiamiin" target="_blank" rel="noopener"><span class="slogo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.4 2.2 1.8 3.6 4.1 3.9v3c-1.6 0-3-.5-4.1-1.3v6.6c0 3.5-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.2 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-3 .8-3 2.4 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.1 2.7-3V3h3.1z"/></svg></span><b>TikTok ↗</b><span>@fadiamiin</span></a>
 </div>
 <div class="videogrid">
 <a class="vcard" href="https://www.instagram.com/reel/DhXXvyyPqLE/" target="_blank" rel="noopener"><img src="assets/p5.jpg" alt="GeoAI reel"><span class="play">▶</span><span class="vt"><span data-en="GeoAI — where do we start?" data-ar="GeoAI — نبدأ من وين؟">GeoAI — where do we start?</span><small>Instagram · @myskiesworld</small></span></a>
@@ -416,9 +440,9 @@ footer .fsocial a{text-decoration:underline;text-underline-offset:4px}
 <p id="thanks" class="dek" style="display:none;margin-top:30px" data-en="Thank you — message received. I'll reply to the email you provided shortly." data-ar="شكراً، وصلت رسالتك. سأتواصل معك عبر البريد الذي أرسلته في أقرب وقت.">Thank you — message received. I'll reply to the email you provided shortly.</p>
 </div></section>
 
-<footer><span data-en="FADI ELAMIN · فادي الأمين" data-ar="فادي الأمين · FADI ELAMIN">FADI ELAMIN · فادي الأمين</span>
+<section id="myskies"><div class="label" data-en="My Skies Aviation" data-ar="My Skies Aviation">My Skies Aviation</div><h2 data-en="Explore the company" data-ar="استكشف الشركة">Explore the company</h2><div class="myskieslinks"><a href="https://www.myskies.net/" target="_blank" rel="noopener">My Skies ↗</a><a href="https://www.myskies.net/products.html" target="_blank" rel="noopener">Products ↗</a><a href="https://www.myskies.net/services.html" target="_blank" rel="noopener">Services ↗</a><a href="https://www.myskies.net/training.html" target="_blank" rel="noopener">Training ↗</a><a href="https://www.myskies.net/geoai.html" target="_blank" rel="noopener">GeoAI ↗</a><a href="https://www.linkedin.com/company/myskiesaviation/posts/" target="_blank" rel="noopener">LinkedIn articles ↗</a><a href="https://www.instagram.com/fadiamiin/" target="_blank" rel="noopener">Instagram content ↗</a></div></section><footer><span data-en="FADI ELAMIN · فادي الأمين" data-ar="فادي الأمين · FADI ELAMIN">FADI ELAMIN · فادي الأمين</span>
 <span data-en="Dubai, UAE" data-ar="دبي، الإمارات">Dubai, UAE</span>
-<span class="fsocial"><a href="https://www.instagram.com/fadiamiin/" target="_blank" rel="noopener">Instagram</a><a href="https://www.instagram.com/myskiesworld/" target="_blank" rel="noopener">My Skies IG</a><a href="https://www.instagram.com/almajaalcast/" target="_blank" rel="noopener">Al-Majaal</a><a href="https://www.facebook.com/myskiesworld" target="_blank" rel="noopener">Facebook</a><a href="https://www.linkedin.com/company/myskiesaviation/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.tiktok.com/@fadiamiin" target="_blank" rel="noopener">TikTok</a><a href="https://www.myskies.net/">My Skies Aviation ↗</a></span></footer>
+<span class="fsocial"><a href="https://www.instagram.com/fadiamiin/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.4" fill="currentColor"/></svg>Instagram</a><a href="https://www.instagram.com/myskiesworld/" target="_blank" rel="noopener">My Skies IG</a><a href="https://www.instagram.com/almajaalcast/" target="_blank" rel="noopener">Al-Majaal</a><a href="https://www.facebook.com/myskiesworld" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8h3V4.5h-3c-2.2 0-4 1.8-4 4V11H7v3.5h3V21h3.5v-6.5h3l.5-3.5h-3.5V8.7c0-.4.3-.7.5-.7z"/></svg>Facebook</a><a href="https://www.linkedin.com/company/myskiesaviation/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.7 4.8 6.1V21h-4v-5.5c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21H9z"/></svg>LinkedIn</a><a href="https://www.tiktok.com/@fadiamiin" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.4 2.2 1.8 3.6 4.1 3.9v3c-1.6 0-3-.5-4.1-1.3v6.6c0 3.5-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.2 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-3 .8-3 2.4 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.1 2.7-3V3h3.1z"/></svg>TikTok</a><a href="https://www.myskies.net/">My Skies Aviation ↗</a></span></footer>
 
 <script>
 let ar=new URLSearchParams(location.search).get('lang')==='ar';
@@ -447,6 +471,9 @@ document.querySelectorAll('.thumbs button').forEach(b=>b.onclick=()=>{
  const cap=document.getElementById('gcap');cap.dataset.en=b.dataset.capEn;cap.dataset.ar=b.dataset.capAr;
  cap.textContent=ar?b.dataset.capAr:b.dataset.capEn;
 });
+/* auto-advance image tabs + gallery */
+document.querySelectorAll('.tabs').forEach(tabs=>{let btns=[...tabs.querySelectorAll('button')],i=0,timer;const step=()=>{i=(btns.findIndex(b=>b.classList.contains('on'))+1)%btns.length;btns[i].click()};const start=()=>timer=setInterval(step,4200);start();tabs.addEventListener('mouseenter',()=>clearInterval(timer));tabs.addEventListener('mouseleave',start);btns.forEach(b=>b.addEventListener('click',()=>{clearInterval(timer);start()}))});
+(()=>{let thumbs=[...document.querySelectorAll('.thumbs button')];if(!thumbs.length)return;let timer;const step=()=>{let i=(thumbs.findIndex(b=>b.classList.contains('on'))+1)%thumbs.length;thumbs[i].click()};const start=()=>timer=setInterval(step,4500);start();document.querySelector('.thumbs').addEventListener('mouseenter',()=>clearInterval(timer));document.querySelector('.thumbs').addEventListener('mouseleave',start)})();
 if(location.hash){const t=document.querySelector(location.hash);if(t){document.documentElement.style.scrollBehavior='auto';setTimeout(()=>window.scrollTo(0,t.getBoundingClientRect().top+window.scrollY),60)}}
 document.getElementById('cform').onsubmit=e=>{e.preventDefault();e.target.style.display='none';document.getElementById('thanks').style.display='block'};
 </script></body></html>
