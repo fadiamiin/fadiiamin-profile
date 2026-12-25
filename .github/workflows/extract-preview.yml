@@ -1,0 +1,24 @@
+name: Extract preview zip
+on:
+  push:
+    branches: [preview-new-design]
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: preview-new-design
+      - name: Move extracted site to root
+        run: |
+          set -e
+          ls -la
+          rsync -a fadiamin-new/ ./
+          rm -rf fadiamin-new .github/workflows/extract-preview.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Deploy extracted preview zip to root"
+          git push origin preview-new-design
